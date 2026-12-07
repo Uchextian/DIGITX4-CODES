@@ -486,6 +486,9 @@ header
   min-height: 80px;
   background: transparent;
 }
+#nav{
+  background: linear-gradient(-145deg, rgb(231, 60, 60) 0%, rgb(246, 159, 195) 100%) center no-repeat;
+}
 
 .header-area .main-nav .logo {
   height: 110px;
